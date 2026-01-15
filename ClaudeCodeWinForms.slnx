@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="AnyCPU" />
+  </Configurations>
+  <Project Path="app/app.csproj">
+    <Platform Project="AnyCPU" />
+  </Project>
+  <Project Path="tests/tests.csproj">
+    <Platform Project="AnyCPU" />
+  </Project>
+</Solution>
